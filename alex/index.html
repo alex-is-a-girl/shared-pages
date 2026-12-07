@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alex Dong</title><meta name="description" content="Alex Dong — projects, thoughts, and things along the way.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%233c73e9'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='sans-serif' font-size='40' fill='white'%3Ea%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/allo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="chat-pane">
+<header><button class="profile" id="about" aria-label="About Alex.D" aria-haspopup="dialog"><img class="avatar profile-photo" src="assets/profile.jpg" alt="" width="68" height="68"><span class="name">Alex.D <span class="chevron">›</span></span></button></header>
+<main aria-label="Alex.D's timeline">
+<section><h2><time datetime="2022-06-20T08:30:00"><strong>Jun 20, 2022</strong> at 8:30 AM</time></h2><div class="messages"><p class="bubble">Hey, just got my Electronic Information Engineering degree</p><p class="bubble tail reacted">Moving to Shanghai. Took that <span class="job-bounce">hardware engineer</span> offer.<button class="reaction" aria-label="React with a wrench" aria-pressed="false">🔧</button></p></div></section>
+<section><h2><time datetime="2022-09-20T10:07:00"><strong>Sep 20, 2022</strong> at 10:07 AM</time></h2><div class="messages"><p class="bubble reacted">Hate it. Try <span class="job-bounce job-bounce-later">overseas sales</span> now.<button class="reaction" aria-label="React with a question mark" aria-pressed="false">❓</button></p><p class="bubble tail">Wait, this is more than just a sales...</p></div></section>
+<section><h2>Things I've been making</h2><div class="messages"><button class="project" data-project="one"><span class="art art-one" aria-hidden="true"><span class="orbit"></span><span class="mini-window"><i></i><i></i><i></i><b>hello, world<span>something starts here.</span></b></span><span class="star">✳</span></span><span class="project-caption"><strong>Something I'm building</strong><span>A selected project · Coming soon</span></span></button></div></section>
+<section><h2><time datetime="2025-08-01T09:00:00"><strong>Aug 1, 2025</strong> at 9:00 AM</time></h2><div class="messages"><p class="bubble tail reacted">Interviewed new teammates. Training them. New role for me.<button class="reaction" aria-label="React with star eyes" aria-pressed="false">🤩</button></p></div></section>
+<section><h2><time datetime="2025-12-12T17:32:00"><strong>Dec 12, 2025</strong> at 5:32 PM</time></h2><div class="messages"><p class="bubble tail reacted">Got my bonus. Let's go shopping girrrrrl<button class="reaction" aria-label="React with champagne" aria-pressed="false">🍾</button></p>
+
+</div></section>
+
+
+
+<div class="end"><span class="typing" aria-label="Typing"><i></i><i></i><i></i></span><p>typing</p></div>
+<nav class="dock" aria-label="Personal spaces">
+<button class="dock-item" data-space="album" aria-haspopup="dialog"><span class="app-icon album-icon" aria-hidden="true"><span class="photo-back"></span><span class="photo-front"><i></i></span></span><span class="dock-label">Album</span></button>
+<button class="dock-item" data-space="notebook" aria-haspopup="dialog"><span class="app-icon notebook-icon" aria-hidden="true"><span class="binding"></span><span class="notebook-lines"></span></span><span class="dock-label">Notebook</span></button>
+<button class="dock-item" data-space="mail" aria-haspopup="dialog"><span class="app-icon mail-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><rect x="10" y="18" width="44" height="30" rx="4"/><path d="M12 21L32 36L52 21M12 46L25 34M52 46L39 34"/></svg></span><span class="dock-label">Mail</span></button>
+</nav>
+
+</main>
+</div>
+<dialog id="detail" aria-labelledby="panel-title"><button class="close" aria-label="Close dialog">×</button><div id="dialog-content"></div></dialog>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body></html>
