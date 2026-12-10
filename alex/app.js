@@ -6,7 +6,7 @@ let closeTimer;
 let panelTrigger;
 const escapeHTML = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const panels = {
-  about: '<span class="label">Hello there</span><h2 id="panel-title">I’m Alex.D.</h2><p>Welcome to my personal space. This is where my story, projects, and interests will live.</p><p>This first draft uses placeholder content. My bio is coming next.</p>',
+  about: "<h2 id=\"panel-title\">It's Alex.</h2><p>Based in Shanghai. Welcome to hire or visit.</p><p>Bio coming soon</p>",
   one: '<span class="label">Project preview</span><h2 id="panel-title">Something I’m building</h2><p>A spot for a selected project: what it is, why I made it, and a few details from the process.</p><p>Project images, details, and links will be added here.</p>',
   two: '<span class="label">Open notebook</span><h2 id="panel-title">Notes & little experiments</h2><p>A place for ideas, discoveries, and work in progress.</p><p>Real notes and experiments will take the place of this sample content.</p>'
 };
